@@ -1,0 +1,33 @@
+{
+ "n": 5197,
+ "name": "Game Accessibility Chronicler",
+ "function": "game accessibility chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#06d6a0",
+ "layout": "coop",
+ "port": 51970,
+ "defaults": [
+  42.0,
+  10.5,
+  3.0,
+  10.0
+ ],
+ "result": [
+  31.5,
+  3.15,
+  40.5,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (accessible play setups)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"26\" r=\"8\" fill=\"#06d6a0\"/><path d=\"M60 38 v26 M34 50 h52 M60 64 l-14 30 M60 64 l16 26\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M24 100 q36 10 72 0\" fill=\"none\" stroke=\"#06d6a0\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
